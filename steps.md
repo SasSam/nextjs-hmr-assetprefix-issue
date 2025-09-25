@@ -1,5 +1,7 @@
 # Steps to replicate the HMR issue with assetPrefix
 
+Issue: https://github.com/vercel/next.js/issues/84232
+
 Please note that these steps contain some Windows-specific commands.
 If you want to run it on Mac or Linux, please adjust accordingly.
 
